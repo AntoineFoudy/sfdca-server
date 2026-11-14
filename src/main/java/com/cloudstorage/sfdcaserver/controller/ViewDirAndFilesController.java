@@ -39,7 +39,7 @@ public class ViewDirAndFilesController {
 
         // Folder does not exist, inform client that request was not found
         if(requestedFolder.isEmpty()) {
-            ResponseEntity.notFound().build();
+            return ResponseEntity.notFound().build();
         }
 
         // Create the Response Object
